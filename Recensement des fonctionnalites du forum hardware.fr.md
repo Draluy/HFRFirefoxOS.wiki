@@ -17,7 +17,10 @@ En dessous on trouve en plus la liste des sous-categories de la categorie.
 
 Vient ensuite la liste des numeros de pages de la categorie/sous-categorie, jusqu'a 500.
 
-En dessous, la liste des topics, avec les topics "sticky" et "sticky/verrouilles" en haut.
+Si on vient d'une categoerie/sous-categorie:
+ - En dessous, la liste des topics, avec les topics "sticky" et "sticky/verrouilles" en haut.
+Si on vient d'un filtre (sujets favoris ou auxquels on a participe ou sujets lus ou nouveaux sujets)
+ - En dessous, la liste des topics toutes categories confondues, chaque categorie etant separee de la suivante par un entete.
 
 Quand on clique sur un topic, sur le drapeau du topic ou l'etoile (mutuellement exclusifs), on arrive sur la liste des posts du topic.
 
@@ -64,3 +67,4 @@ En bas de page on retrouve la liste des numeros de pages du topic, ainsi que des
 - Une textbox area permettant une reponse rapide au post, compose d'une zone de saisie et d'une zone de choix de smilies. En dessous un bouton de validation.
 - une combobox permettant d'aller vers une autre categorie, la page d'accueil du forum, ou ses messages prives.
 
+Enfin, tout en bas, unen liste de suggestion de topics apparentes.
