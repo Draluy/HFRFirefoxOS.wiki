@@ -2,7 +2,9 @@
 
 Bandeau :  se deconnecter - profil - recherche - aide
 Bandeau pour les posts: tous - favoris - sujets participes - sujets  lus - nouveaux sujets
+
 Lien vers messages prives
+
 Actions : tout marquer comme ancien - reinitialiseer les drapeaux 
 
 On trouve aussi un fil d'ariane.
