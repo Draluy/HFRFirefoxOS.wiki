@@ -1,6 +1,7 @@
 # Page de garde - Categories
 
 Bandeau :  se deconnecter - profil - recherche - aide
+
 Bandeau pour les posts: tous - favoris - sujets participes - sujets  lus - nouveaux sujets
 
 Lien vers messages prives
