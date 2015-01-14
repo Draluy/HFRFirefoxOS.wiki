@@ -20,6 +20,6 @@ Bonne journée,
 
 virginie
 
-![](http://i.imgur.com/yd9vXx1.jpg)![](http://i.imgur.com/klI4rY6.jpg)
+![](http://i.imgur.com/yd9vXx1.jpg)  ![](http://i.imgur.com/klI4rY6.jpg)
 
   
